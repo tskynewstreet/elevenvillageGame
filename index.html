@@ -27,14 +27,16 @@
             aspect-ratio: 585 / 1266;
             max-width: 100%;
             border-radius: 16px;
-            overflow: hidden;
+            overflow: hidden; /* はみ出たバッジ部分を切り抜く */
             box-shadow: 0 4px 24px rgba(0, 0, 0, 0.7);
             background-color: #000;
+            position: relative;
         }
 
         iframe {
             width: 100%;
-            height: 100%;
+            /* バッジの高さ(約48px)の分だけ縦に引き伸ばして枠外へ押し出す */
+            height: calc(100% + 48px);
             border: none;
             display: block;
         }
@@ -60,3 +62,4 @@
     </footer>
 </body>
 </html>
+
