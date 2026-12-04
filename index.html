@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -12,10 +11,24 @@
             box-sizing: border-box;
         }
 
+        body {
+            background-color: #111; /* 背景をダークグレーにしてゲームを見やすく */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
         iframe {
             width: 100%;
-            height: 100vh;
+            max-width: 400px;       /* PCで見たときの最大横幅（お好みで変更可） */
+            height: 85vh;           /* 画面の高さの85%に収めてフッターも見せる */
+            max-height: 750px;      /* 縦に長くなりすぎないように制限 */
+            aspect-ratio: 9 / 16;   /* スマホの縦長比率（9:16）を維持 */
             border: none;
+            border-radius: 12px;    /* 角を少し丸くしてスマホ画面風に */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
             display: block;
         }
 
@@ -28,7 +41,7 @@
     </style>
 </head>
 <body>
-    <iframe src="https://6b123d85b318a4aebd89f7cb--tranquil-sawine-3d6817.netlify.app/"
+    <iframe src="https://netlify.app"
             allowfullscreen>
     </iframe>
 
